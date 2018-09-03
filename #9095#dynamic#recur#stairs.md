@@ -1,7 +1,9 @@
 #include <stdio.h> 
 
 int dynmc[12]={0, 1, 2, 4}; 
+
 int main(){ 
+
     int T,n; 
     scanf("%d", &T); 
 
