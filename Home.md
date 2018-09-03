@@ -1,1 +1,1 @@
-Welcome to the baekjoon wiki!
+higher than any other!
